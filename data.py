@@ -37,7 +37,7 @@ NONALC = rows("nonalc", [
 ])
 
 MEAT = rows("meat", [
- ["Chomps","Meat sticks","Clean-label grass-fed beef and turkey sticks","Co-investments with Western Smokehouse Partners and Landmark Snacks","161% sales growth vs. 16.1% for the category; reported to be filling only 85% of orders",0,"Private",None,0,"2025-10","Nebraska plant announced"],
+ ["Chomps","Meat sticks","Clean-label grass-fed beef and turkey sticks","Sixth Street (2026 minority stake), Stride Consumer Partners (2021); co-investments with Western Smokehouse Partners and Landmark Snacks","161% sales growth vs. 16.1% for the category; reported to be filling only 85% of orders",0,"Private",None,0,"2026-11","$350M minority stake sold to Sixth Street"],
  ["Archer","Meat sticks","Grass-fed beef, turkey, and now chicken sticks","Not shown","Sales up 57% in 2025; set a $300M sales goal for 2025",0,"Private",None,0,"2026-04","Star Wars collab and chicken launch"],
  ["New Primal","Meat sticks","Clean-label sticks, including kids' minis at Aldi","Not shown","Roadmap to $100M+ retail sales in 2026 across about 15,000 doors; tripled capacity",1,"Private",21.2,1,"2026-06","Named Processor of the Year"],
  ["Singing Pastures","Meat sticks","Female-founded meat sticks built for women on the go","Bullish","Targets women, one of the fastest-growing on-the-go protein segments",1,"Private",None,0,"2026-04","Bullish investment"],
@@ -71,6 +71,7 @@ WEAR = rows("wear", [
  ["OSleeve","Ring accessories","Protective sleeves for Oura and Ultrahuman rings","Not shown","Utility accessory for active wear",0,"Private",None,0,None,""],
  ["Mira","Women's health platforms","At-home hormone testing","Not shown","Lab-grade hormone data integrated into Oura (Feb 2026)",1,"Private",None,0,"2026-02","Oura partnership"],
  ["Midi Health","Women's health platforms","Virtual menopause and midlife care","Not shown","Oura care partner; insurance-covered midlife care at scale",0,"Private",50,1,"2025-10","$50M Series C"],
+ ["Embr Labs","Women's health platforms","Embr Wave wrist device that cools and warms to ease hot flashes and night sweats","Not shown","IP portfolio bought by Therabody (Nov 2026) as it builds a women's health line",0,"Acquired",None,0,"2026-11","IP acquired by Therabody"],
  ["Maven Clinic","Women's health platforms","Virtual women's and family health clinic","Not shown","Oura partner; reported to be eyeing an IPO window",0,"Private",420,1,None,""],
 ])
 
@@ -108,6 +109,7 @@ DEALS = {
  ("2024-07","Jul 2024","Athletic Brewing","NA beer","$50M at ~$800M","General Atlantic (lead)","Valuation roughly doubled in two years","r",50),
 ],
 "meat": [
+ ("2026-11","Nov 2026","Chomps","Clean-label meat sticks","$350M minority stake (secondary)","Sixth Street; Stride Consumer Partners (existing)","Large PE check confirms meat sticks as a scaled, institutional category","s",350),
  ("2026-04","Apr 2026","Singing Pastures","Female-founded meat sticks","Investment","Bullish","Consumer investors back women-focused protein","r",None),
  ("2026-03","Mar 2026","Good Warrior","PepsiCo beef sticks","Brand launch","PepsiCo","A top strategic enters meat sticks","s",None),
  ("2026-03","Mar 2026","Beyond","Plant-based meat","Rebrand to Beyond, The Plant Protein Co.","","Plant-based leader drops 'meat' from its name","s",None),
@@ -118,6 +120,7 @@ DEALS = {
  ("2021-05","May 2021","Mighty Spark","Specialty meat snacks","Acquired","Swander Pace Capital, Branch Brook","PE comp for the category","e",None),
 ],
 "wear": [
+ ("2026-11","Nov 2026","Embr Labs","Menopause hot-flash wearable","IP portfolio acquired, terms undisclosed","Therabody (acquirer)","Recovery-tech strategic buys its way into menopause wearables","e",None),
  ("2026-09","Sep 2026","Oura","Smart ring","$2.2B IPO postponed (~$15.6B at midpoint)","Goldman Sachs, Morgan Stanley, J.P. Morgan (underwriters)","Profitable and growing ~90%, but chose to wait on valuation","e",2200),
  ("2026-09","Sep 2026","Ultrahuman","Smart ring","$70M round","Not disclosed","Challenger funding as it returns to the U.S.","r",70),
  ("2025-11","Nov 2025","Lumia","Smart earrings","$7M raise","Not disclosed","Earrings as the next form factor","r",7),
