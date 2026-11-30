@@ -62,6 +62,7 @@ WEAR = rows("wear", [
  ["Ultrahuman","Smart rings","Titanium ring with no subscription; Ring Pro shipping in the U.S.","Not shown","About $140M annualized revenue (Sacra); demand ran far ahead of U.S. supply",1,"Private",70,1,"2026-09","$70M round"],
  ["Circular","Smart rings","Smart ring; Ring 3 Pro and Slim due in early 2027","Not shown","Positioning around an FDA-cleared ECG feature",0,"Private",None,0,None,""],
  ["Movano Evie","Smart rings","Women-first smart ring, $269, no subscription","Public (Nasdaq: MOVE)","Early women-specific ring; a useful lesson in how hard hardware distribution is",0,"Public",None,0,None,""],
+ ["Enya Health","Smart rings","Design-first women's health smart ring tracking cycles and hormonal shifts via continuous temperature (Denmark)","Innovation Fund Denmark (Innobooster grant)","Women-first ring at the pre-launch stage, recruiting product testers from a waitlist",0,"Private",0.1,0,"2026-11","DKK 1M Innobooster grant from Innovation Fund Denmark (Femtech Insider, Nov 24, 2026)"],
  ["Samsung Galaxy Ring","Strategics","Ring bundled into the Galaxy ecosystem","Samsung","Ring 2 likely pushed to 2027 amid patent fights",0,"Public",None,0,None,""],
  ["Lumia","Smart earrings","Smart earrings tracking blood flow, sleep, temperature, and cycle","Not shown","Team from Bose, Peloton, WHOOP and Philips; Lumia 2 launched with new funding",1,"Private",7,1,"2025-11","$7M raise and Lumia 2 launch"],
  ["Incora Health","Smart earrings","Fertility-focused earring tracking basal temperature, HRV, and sleep","Medical school partnership; seed investors","Completed a clinical trial before launch, rare at seed stage",1,"Private",0.5,1,None,""],
@@ -118,6 +119,7 @@ DEALS = {
  ("2021-05","May 2021","Mighty Spark","Specialty meat snacks","Acquired","Swander Pace Capital, Branch Brook","PE comp for the category","e",None),
 ],
 "wear": [
+ ("2026-11","Nov 2026","Enya Health","Women's health smart ring","DKK 1M (~$0.1M) Innobooster grant","Innovation Fund Denmark","Non-dilutive money for a pre-launch, women-first ring","r",0.1),
  ("2026-09","Sep 2026","Oura","Smart ring","$2.2B IPO postponed (~$15.6B at midpoint)","Goldman Sachs, Morgan Stanley, J.P. Morgan (underwriters)","Profitable and growing ~90%, but chose to wait on valuation","e",2200),
  ("2026-09","Sep 2026","Ultrahuman","Smart ring","$70M round","Not disclosed","Challenger funding as it returns to the U.S.","r",70),
  ("2025-11","Nov 2025","Lumia","Smart earrings","$7M raise","Not disclosed","Earrings as the next form factor","r",7),
