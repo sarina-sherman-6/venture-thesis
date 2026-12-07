@@ -26,8 +26,10 @@ NONALC = rows("nonalc", [
  ["The Calmer Co","Functional tonics","Kava-based relaxation products from Pacific Island supply chain","Novus Capital (lead manager)","Raising to expand U.S. wholesale and Amazon; kava as an alcohol alternative",0,"Public",1.6,1,"2026-02","$1.6M placement for U.S. expansion"],
  ["Athletic Brewing","NA beer","Largest dedicated non-alcoholic brewery in the U.S.","General Atlantic, Keurig Dr Pepper","Around $800M valuation; held 19%+ of NA beer and drove about a third of its growth (NIQ, 2024)",0,"Private",251,1,"2024-07","$50M led by General Atlantic"],
  ["Collider Brew Co","NA beer","Adaptogen and functional-mushroom NA beer (UK)","DMG Ventures, SyndicateRoom","NA beer plus function; pre-seed beat its target",1,"Private",0.9,0,"2024-11","£720K pre-seed"],
+ ["RationAle","NA beer","Non-alcoholic craft beer sold in 15 states and online","DockFi (credit line), friends-and-family equity","First debt financing, an inventory-backed line; ranked seventh in NA craft beer dollar-share growth (NIQ, per the company)",0,"Private",None,0,"2026-12","First credit line from DockFi; seed round in progress"],
  ["HOPWTR","Hop water","Calorie-free sparkling hop water with adaptogens and nootropics","Constellation Ventures (2021), then acquired","Constellation bought the remaining stake after a venture investment, the playbook in action",0,"Acquired",None,0,"2026-03","Constellation agrees to buy remaining stake"],
  ["Ghia","NA spirits","Non-alcoholic aperitif and spritz, founded by Mélanie Masarin","Not shown","Category-defining NA aperitif with strong brand and on-premise presence",1,"Private",None,0,None,""],
+ ["The Pathfinder","NA spirits","Bitter, botanical non-alcoholic spirit made from fermented and distilled hemp","Stoli Group (lead, Series B and C)","Stoli has led three straight rounds; new funds target natural grocery and a UK push via Kore",0,"Private",7.7,1,"2026-12","$4.1M Series C led by Stoli Group"],
  ["Three Spirit","NA spirits","Functional plant-based elixirs (Livener, Social, Nightcap)","CircleUp","First functional NA spirit in UK grocery (Waitrose, 2026)",0,"Private",3.7,1,"2026-06","Waitrose launch"],
  ["Cann","Hemp THC drinks","Microdosed THC social tonic","Not shown","Federal hemp THC limit hits in November 2026; CEO calls it a one-year shot clock for real rules",0,"Private",None,0,"2025-11","Federal hemp THC limit passed"],
  ["Cycling Frog","Hemp THC drinks","THC seltzers","Not shown","Founding member of a Colorado coalition pushing for THC beverage rules",0,"Private",None,0,"2026-04","Colorado THC Beverage Coalition"],
@@ -79,6 +81,7 @@ COMPANIES = FIBER + NONALC + MEAT + WEAR
 # Deals per thesis: (key YYYY-MM, label, company, sub, deal, backers, readthrough, kind r/e/s, $M or None)
 DEALS = {
 "fiber": [
+ ("2026-12","Dec 2026","FoodMarble","At-home breath tests for gut fermentation","$8.9M Series A","Kharis Capital, Bramble Investments (co-leads), Kirin, Pixel Perfect Ventures, SOSV","A food strategic (Kirin) buys into gut data","r",8.9),
  ("2026-09","Sep 2026","Tiny Health","Gut microbiome testing","$33M Series B ($46M total)","B Capital (lead), Spero Ventures","Gut data moving toward standard of care","r",33),
  ("2026-06","Jun 2026","Myota","Clinically validated fiber blends","$4.5M Series A","PeakBridge (lead)","Fiber IP going B2B in the U.S.","r",4.5),
  ("2026-06","Jun 2026","Grüns","Gummies with 6 g prebiotic fiber","Unilever buys 80% for €767M; ~$1.2B implied","Unilever","Roughly 4x trailing revenue, under three years from launch","e",1200),
@@ -96,6 +99,8 @@ DEALS = {
  ("2021-08","2021","COMET","Arabinoxylan fiber","$22M Series C","Open Prairie (lead), Louis Dreyfus, BDC Capital, Sofinnova","Patented upcycled fiber; strategic ag investor","r",22),
 ],
 "nonalc": [
+ ("2026-12","Dec 2026","The Pathfinder","Hemp-based NA spirit","$4.1M Series C","Stoli Group (lead)","A spirits strategic keeps leading rounds in NA","r",4.1),
+ ("2026-12","Dec 2026","RationAle","NA craft beer","Inventory-backed credit line (undisclosed)","DockFi","Asset-based debt reaching seed-stage NA brands","r",None),
  ("2026-10","Oct 2026","Hiyo","Functional social tonic","$20.8M Series B","Constellation Brands (lead), Live Nation","Strategic re-up a year after its first stake","r",20.8),
  ("2026-03","Mar 2026","HOPWTR","Hop water with adaptogens","Constellation buys remaining interest","Constellation Brands","Venture stake from 2021 converts to full acquisition","e",None),
  ("2026-02","Feb 2026","The Calmer Co","Kava relaxation products","$1.6M placement","Novus Capital (lead manager)","Kava gets capital for U.S. wholesale","r",1.6),
