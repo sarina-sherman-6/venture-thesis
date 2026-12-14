@@ -33,6 +33,7 @@ NONALC = rows("nonalc", [
  ["Cycling Frog","Hemp THC drinks","THC seltzers","Not shown","Founding member of a Colorado coalition pushing for THC beverage rules",0,"Private",None,0,"2026-04","Colorado THC Beverage Coalition"],
  ["Constellation Brands NA portfolio","Strategics","Corona Non-Alcoholic, Kim Crawford Illuminate, Modelo Chelada NA, HOPWTR","Constellation Brands","The most active strategic: venture stakes that convert to acquisitions",0,"Public",None,0,"2026-03","HOPWTR acquisition"],
  ["Live Nation New Ventures","Strategics","Equity stakes plus pouring rights at venues and festivals","Live Nation","Backs Hiyo, Liquid Death, Owen's; Athletic is its NA beer partner at 100+ venues",0,"Public",None,0,"2025-12","Hiyo equity and venue partnership"],
+ ["Opius Distillery","NA spirits","Belgian 0.0% botanical spirit alternatives sold mostly to bars, restaurants and hotels in 14 countries","Albert Baladi (ex-Beam Suntory CEO, co-lead), Wim Destoop (ex-PepsiCo Northern Europe, co-lead), other drinks executives","U.S. is 27% of revenue about a year after launch; reports 51% growth from 2025 to 2026",0,"Private",3.3,0,"2026-12","$3.3M seed co-led by ex-Beam Suntory and PepsiCo executives"],
  ["Heineken 0.0","Strategics","Global NA lager","Heineken","Incumbent benchmark for NA beer at scale",0,"Public",None,0,None,""],
 ])
 
@@ -71,6 +72,7 @@ WEAR = rows("wear", [
  ["OSleeve","Ring accessories","Protective sleeves for Oura and Ultrahuman rings","Not shown","Utility accessory for active wear",0,"Private",None,0,None,""],
  ["Mira","Women's health platforms","At-home hormone testing","Not shown","Lab-grade hormone data integrated into Oura (Feb 2026)",1,"Private",None,0,"2026-02","Oura partnership"],
  ["Midi Health","Women's health platforms","Virtual menopause and midlife care","Not shown","Oura care partner; insurance-covered midlife care at scale",0,"Private",50,1,"2025-10","$50M Series C"],
+ ["Alloy Health","Women's health platforms","Virtual perimenopause and menopause care in all 50 states, expanding into skincare, weight and sexual health","Kairos (lead), Amboy Street Ventures, Radiate Capital, PACE Healthcare Capital","Midlife telehealth beyond Midi still raising; $32M raised to date",0,"Private",32,0,"2026-12","$13M Series B led by Kairos"],
  ["Maven Clinic","Women's health platforms","Virtual women's and family health clinic","Not shown","Oura partner; reported to be eyeing an IPO window",0,"Private",420,1,None,""],
 ])
 
@@ -96,6 +98,7 @@ DEALS = {
  ("2021-08","2021","COMET","Arabinoxylan fiber","$22M Series C","Open Prairie (lead), Louis Dreyfus, BDC Capital, Sofinnova","Patented upcycled fiber; strategic ag investor","r",22),
 ],
 "nonalc": [
+ ("2026-12","Dec 2026","Opius Distillery","Belgian NA spirits","$3.3M (EUR 3M) seed","Albert Baladi (co-lead), Wim Destoop (co-lead), other drinks executives","Big-spirits and PepsiCo veterans back NA spirits with their own money","r",3.3),
  ("2026-10","Oct 2026","Hiyo","Functional social tonic","$20.8M Series B","Constellation Brands (lead), Live Nation","Strategic re-up a year after its first stake","r",20.8),
  ("2026-03","Mar 2026","HOPWTR","Hop water with adaptogens","Constellation buys remaining interest","Constellation Brands","Venture stake from 2021 converts to full acquisition","e",None),
  ("2026-02","Feb 2026","The Calmer Co","Kava relaxation products","$1.6M placement","Novus Capital (lead manager)","Kava gets capital for U.S. wholesale","r",1.6),
@@ -118,6 +121,7 @@ DEALS = {
  ("2021-05","May 2021","Mighty Spark","Specialty meat snacks","Acquired","Swander Pace Capital, Branch Brook","PE comp for the category","e",None),
 ],
 "wear": [
+ ("2026-12","Dec 2026","Alloy Health","Menopause care","$13M Series B ($32M total)","Kairos (lead), Amboy Street Ventures, Radiate Capital, PACE Healthcare Capital","Midlife care keeps drawing venture money beyond Midi","r",13),
  ("2026-09","Sep 2026","Oura","Smart ring","$2.2B IPO postponed (~$15.6B at midpoint)","Goldman Sachs, Morgan Stanley, J.P. Morgan (underwriters)","Profitable and growing ~90%, but chose to wait on valuation","e",2200),
  ("2026-09","Sep 2026","Ultrahuman","Smart ring","$70M round","Not disclosed","Challenger funding as it returns to the U.S.","r",70),
  ("2025-11","Nov 2025","Lumia","Smart earrings","$7M raise","Not disclosed","Earrings as the next form factor","r",7),
