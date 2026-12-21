@@ -29,6 +29,7 @@ NONALC = rows("nonalc", [
  ["HOPWTR","Hop water","Calorie-free sparkling hop water with adaptogens and nootropics","Constellation Ventures (2021), then acquired","Constellation bought the remaining stake after a venture investment, the playbook in action",0,"Acquired",None,0,"2026-03","Constellation agrees to buy remaining stake"],
  ["Ghia","NA spirits","Non-alcoholic aperitif and spritz, founded by Mélanie Masarin","Not shown","Category-defining NA aperitif with strong brand and on-premise presence",1,"Private",None,0,None,""],
  ["Three Spirit","NA spirits","Functional plant-based elixirs (Livener, Social, Nightcap)","CircleUp","First functional NA spirit in UK grocery (Waitrose, 2026)",0,"Private",3.7,1,"2026-06","Waitrose launch"],
+ ["Opius","NA spirits","Belgian distiller of four botanical non-alcoholic spirit-style elixirs, founded 2020","Albert Baladi (ex-Beam Suntory CEO), Wim Destoop (ex-PepsiCo Northern Europe), other drinks-industry angels","Former big-spirits and big-soda operators writing checks into NA spirits; funding capacity and distribution to 14 countries across the U.S. and Europe",0,"Private",3.3,0,"2026-12","$3.3M (EUR 3M) seed led by Albert Baladi and Wim Destoop"],
  ["Cann","Hemp THC drinks","Microdosed THC social tonic","Not shown","Federal hemp THC limit hits in November 2026; CEO calls it a one-year shot clock for real rules",0,"Private",None,0,"2025-11","Federal hemp THC limit passed"],
  ["Cycling Frog","Hemp THC drinks","THC seltzers","Not shown","Founding member of a Colorado coalition pushing for THC beverage rules",0,"Private",None,0,"2026-04","Colorado THC Beverage Coalition"],
  ["Constellation Brands NA portfolio","Strategics","Corona Non-Alcoholic, Kim Crawford Illuminate, Modelo Chelada NA, HOPWTR","Constellation Brands","The most active strategic: venture stakes that convert to acquisitions",0,"Public",None,0,"2026-03","HOPWTR acquisition"],
@@ -58,7 +59,7 @@ MEAT = rows("meat", [
 ])
 
 WEAR = rows("wear", [
- ["Oura","Smart rings","Smart ring plus membership; sleep, cycle, pregnancy, and metabolic insights","Fidelity (lead, 2025), Dexcom, Forerunner Ventures","About 72% of members are women; 5.7M paid members; postponed a $2.2B IPO on Sep 29, 2026",0,"Private",1500,1,"2026-09","IPO postponed"],
+ ["Oura","Smart rings","Smart ring plus membership; sleep, cycle, pregnancy, and metabolic insights","Fidelity (lead, 2025), Dexcom, Forerunner Ventures","About 72% of members are women; 5.7M paid members; postponed a $2.2B IPO on Sep 29, 2026; closed a $625M buy of AI primary care company Counsel Health in Dec 2026",0,"Private",1500,1,"2026-12","Closed $625M acquisition of Counsel Health"],
  ["Ultrahuman","Smart rings","Titanium ring with no subscription; Ring Pro shipping in the U.S.","Not shown","About $140M annualized revenue (Sacra); demand ran far ahead of U.S. supply",1,"Private",70,1,"2026-09","$70M round"],
  ["Circular","Smart rings","Smart ring; Ring 3 Pro and Slim due in early 2027","Not shown","Positioning around an FDA-cleared ECG feature",0,"Private",None,0,None,""],
  ["Movano Evie","Smart rings","Women-first smart ring, $269, no subscription","Public (Nasdaq: MOVE)","Early women-specific ring; a useful lesson in how hard hardware distribution is",0,"Public",None,0,None,""],
@@ -96,6 +97,7 @@ DEALS = {
  ("2021-08","2021","COMET","Arabinoxylan fiber","$22M Series C","Open Prairie (lead), Louis Dreyfus, BDC Capital, Sofinnova","Patented upcycled fiber; strategic ag investor","r",22),
 ],
 "nonalc": [
+ ("2026-12","Dec 2026","Opius","Belgian NA spirit elixirs","$3.3M (EUR 3M) seed","Albert Baladi (lead), Wim Destoop (lead), drinks-industry angels","Ex-Beam Suntory and ex-PepsiCo operators back NA spirits for U.S. and EU expansion","r",3.3),
  ("2026-10","Oct 2026","Hiyo","Functional social tonic","$20.8M Series B","Constellation Brands (lead), Live Nation","Strategic re-up a year after its first stake","r",20.8),
  ("2026-03","Mar 2026","HOPWTR","Hop water with adaptogens","Constellation buys remaining interest","Constellation Brands","Venture stake from 2021 converts to full acquisition","e",None),
  ("2026-02","Feb 2026","The Calmer Co","Kava relaxation products","$1.6M placement","Novus Capital (lead manager)","Kava gets capital for U.S. wholesale","r",1.6),
@@ -118,6 +120,7 @@ DEALS = {
  ("2021-05","May 2021","Mighty Spark","Specialty meat snacks","Acquired","Swander Pace Capital, Branch Brook","PE comp for the category","e",None),
 ],
 "wear": [
+ ("2026-12","Dec 2026","Oura","Smart ring","Closes $625M acquisition of Counsel Health","Oura (acquirer)","Ring company buys AI-led virtual primary care, moving from tracking to care delivery","e",625),
  ("2026-09","Sep 2026","Oura","Smart ring","$2.2B IPO postponed (~$15.6B at midpoint)","Goldman Sachs, Morgan Stanley, J.P. Morgan (underwriters)","Profitable and growing ~90%, but chose to wait on valuation","e",2200),
  ("2026-09","Sep 2026","Ultrahuman","Smart ring","$70M round","Not disclosed","Challenger funding as it returns to the U.S.","r",70),
  ("2025-11","Nov 2025","Lumia","Smart earrings","$7M raise","Not disclosed","Earrings as the next form factor","r",7),
